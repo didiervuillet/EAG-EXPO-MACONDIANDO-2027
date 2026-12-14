@@ -1,0 +1,46 @@
+.zoomoeuvre{
+ 
+  justify-content: center;
+  display : flex;
+  align-items: center;
+  flex-direction: column;
+
+.zoomimage{
+ 
+  display:flex;
+  flex-direction: row;
+  btn{
+    border:solid 5px black;
+   gap:10px;
+  }
+  img {
+ 
+    width: auto; 
+   
+      height: 500px; /* Maintain aspect ratio */
+      display: block; /* Prevent default image spacing */
+      margin: 0; /* Center the image */
+    
+    }
+ 
+}
+
+
+
+  .textephoto{
+ 
+    text-align: center;
+    margin-bottom: -2em;
+  }
+  h5{
+   
+    margin-bottom: -2em;
+    }
+  }
+  
+  /* Additional styles for the window (optional): */
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; /* Light gray background */
+  }
