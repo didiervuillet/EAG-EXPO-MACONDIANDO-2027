@@ -111,11 +111,7 @@ function parsePhotoTitle(title) {
 }
 
 async function fetchPhotos() {
-    if (!window.FLICKR_PROXY_URL) {
-        throw new Error("L’URL du proxy Flickr n’est pas configurée.");
-    }
-
-    const response = await fetch(window.FLICKR_PROXY_URL);
+    const response = await fetch("photos.json");
     if (!response.ok) throw new Error("Impossible de charger les œuvres.");
     const data = await response.json();
     if (data.stat === "fail") throw new Error(data.message || "Impossible de charger les œuvres.");

@@ -1,7 +1,0 @@
-name = "eag-expo-flickr"
-main = "src/index.mjs"
-compatibility_date = "2026-12-14"
-workers_dev = true
-
-[vars]
-ALLOWED_ORIGIN = "https://didiervuillet.github.io"
